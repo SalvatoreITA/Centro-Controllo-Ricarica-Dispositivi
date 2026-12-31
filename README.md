@@ -113,7 +113,7 @@ La soglia di avvio resta sempre sotto quella di stop: se le incroci, l'altra si 
 
 ## 🔔 Notifiche (blueprint)
 
-[![Importa blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FSalvatoreITA%2FCentro-Controllo-Ricarica-Dispositivi%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fdomhouse%2Fcentro_controllo_ricarica_notifiche.yaml)
+[![Importa blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FSalvatoreITA%2FCentro-Controllo-Ricarica-Dispositivi%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fdomhouse%2Fdh_centro_controllo_ricarica.yaml)
 
 Importa il blueprint e crea **una sola automazione**, che vale per tutti i dispositivi:
 

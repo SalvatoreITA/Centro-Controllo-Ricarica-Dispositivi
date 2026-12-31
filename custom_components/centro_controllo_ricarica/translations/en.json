@@ -1,0 +1,133 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "New device to charge",
+        "description": "Pick the device battery sensor and the plug/switch that powers it. Thresholds, auto charging and notifications are then set from the entities.",
+        "data": {
+          "nome": "Device name",
+          "sensore_batteria": "Battery sensor (%)",
+          "switch_ricarica": "Charging switch / plug"
+        }
+      }
+    },
+    "error": {
+      "nome_vuoto": "Enter a name.",
+      "stessa_entita": "Battery sensor and switch must be different entities."
+    },
+    "abort": {
+      "already_configured": "A device with this name already exists."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Edit device",
+        "data": {
+          "sensore_batteria": "Battery sensor (%)",
+          "switch_ricarica": "Charging switch / plug"
+        }
+      }
+    },
+    "error": {
+      "stessa_entita": "Battery sensor and switch must be different entities."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "batteria": {
+        "name": "Battery"
+      },
+      "stato": {
+        "name": "Status",
+        "state": {
+          "in_carica": "Charging",
+          "a_batteria": "On battery",
+          "non_disponibile": "Unavailable"
+        }
+      },
+      "tempo_in_carica": {
+        "name": "Time charging"
+      },
+      "tempo_a_batteria": {
+        "name": "Time on battery"
+      },
+      "durata_ultima_ricarica": {
+        "name": "Last charge duration"
+      },
+      "ricariche_oggi": {
+        "name": "Charges today"
+      },
+      "ricariche_ieri": {
+        "name": "Charges yesterday"
+      },
+      "ricariche_mese": {
+        "name": "Charges this month"
+      },
+      "ricariche_anno": {
+        "name": "Charges this year"
+      },
+      "ricariche_totali": {
+        "name": "Total charges"
+      },
+      "data_reset": {
+        "name": "Statistics reset date"
+      }
+    },
+    "binary_sensor": {
+      "in_carica": {
+        "name": "Charging"
+      }
+    },
+    "switch": {
+      "ricarica": {
+        "name": "Charging"
+      },
+      "ricarica_automatica": {
+        "name": "Auto charging"
+      },
+      "notifica_push": {
+        "name": "Push notification"
+      },
+      "notifica_google": {
+        "name": "Google notification"
+      },
+      "notifica_alexa": {
+        "name": "Alexa notification"
+      }
+    },
+    "number": {
+      "soglia_avvio": {
+        "name": "Start charging level"
+      },
+      "soglia_stop": {
+        "name": "Stop charging level"
+      }
+    },
+    "time": {
+      "orario_inizio_notifiche": {
+        "name": "Notifications start time"
+      },
+      "orario_fine_notifiche": {
+        "name": "Notifications end time"
+      }
+    },
+    "button": {
+      "reset_statistiche": {
+        "name": "Reset statistics"
+      }
+    }
+  },
+  "services": {
+    "reset_statistiche": {
+      "name": "Reset statistics",
+      "description": "Reset charge counters (today, yesterday, month, year, total). Without a device, resets all.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Device",
+          "description": "Device to reset (empty = all)."
+        }
+      }
+    }
+  }
+}

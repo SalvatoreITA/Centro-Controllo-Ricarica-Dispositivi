@@ -1,5 +1,5 @@
 blueprint:
-  name: DomHouse - Centro Controllo Ricarica Dispositivi - Notifiche
+  name: Centro Controllo Ricarica Dispositivi - Notifiche (DomHouse.it)
   description: >
     Smista gli avvisi di **Centro Controllo Ricarica Dispositivi** su push,
     Google e Alexa: **ricarica completata** (con il tempo di ricarica) e
@@ -13,11 +13,12 @@ blueprint:
 
     Scegli solo i target su cui inviare. Lascia vuoto un canale per non usarlo.
 
-    ⚙️ **Versione**: 1.1.1
+    ⚙️ **Versione**: 1.1.2
 
     👨‍💻 **Sviluppatore**: Salvatore Lentini
 
     🌐 **Sito Web**: [www.domhouse.it](https://domhouse.it)
+
   domain: automation
   author: DomHouse.it
   source_url: https://github.com/SalvatoreITA/Centro-Controllo-Ricarica-Dispositivi/blob/main/blueprints/automation/domhouse/centro_controllo_ricarica_notifiche.yaml

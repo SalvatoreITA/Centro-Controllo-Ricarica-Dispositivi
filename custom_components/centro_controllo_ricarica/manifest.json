@@ -1,0 +1,13 @@
+{
+  "domain": "centro_controllo_ricarica",
+  "name": "Centro Controllo Ricarica Dispositivi",
+  "codeowners": ["@SalvatoreITA"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/SalvatoreITA/Centro-Controllo-Ricarica-Dispositivi",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/SalvatoreITA/Centro-Controllo-Ricarica-Dispositivi/issues",
+  "requirements": [],
+  "version": "2.0.0"
+}

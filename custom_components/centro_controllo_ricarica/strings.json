@@ -1,0 +1,133 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nuovo dispositivo da ricaricare",
+        "description": "Scegli il sensore batteria del dispositivo e la presa/switch che lo alimenta. Soglie, ricarica automatica e notifiche si regolano poi dalle entità.",
+        "data": {
+          "nome": "Nome dispositivo",
+          "sensore_batteria": "Sensore batteria (%)",
+          "switch_ricarica": "Switch / presa per la ricarica"
+        }
+      }
+    },
+    "error": {
+      "nome_vuoto": "Inserisci un nome.",
+      "stessa_entita": "Sensore batteria e switch devono essere entità diverse."
+    },
+    "abort": {
+      "already_configured": "Esiste già un dispositivo con questo nome."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Modifica dispositivo",
+        "data": {
+          "sensore_batteria": "Sensore batteria (%)",
+          "switch_ricarica": "Switch / presa per la ricarica"
+        }
+      }
+    },
+    "error": {
+      "stessa_entita": "Sensore batteria e switch devono essere entità diverse."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "batteria": {
+        "name": "Batteria"
+      },
+      "stato": {
+        "name": "Stato",
+        "state": {
+          "in_carica": "In carica",
+          "a_batteria": "A batteria",
+          "non_disponibile": "Non disponibile"
+        }
+      },
+      "tempo_in_carica": {
+        "name": "Tempo in carica"
+      },
+      "tempo_a_batteria": {
+        "name": "Tempo a batteria"
+      },
+      "durata_ultima_ricarica": {
+        "name": "Durata ultima ricarica"
+      },
+      "ricariche_oggi": {
+        "name": "Ricariche oggi"
+      },
+      "ricariche_ieri": {
+        "name": "Ricariche ieri"
+      },
+      "ricariche_mese": {
+        "name": "Ricariche mese"
+      },
+      "ricariche_anno": {
+        "name": "Ricariche anno"
+      },
+      "ricariche_totali": {
+        "name": "Ricariche totali"
+      },
+      "data_reset": {
+        "name": "Data reset statistiche"
+      }
+    },
+    "binary_sensor": {
+      "in_carica": {
+        "name": "In carica"
+      }
+    },
+    "switch": {
+      "ricarica": {
+        "name": "Ricarica"
+      },
+      "ricarica_automatica": {
+        "name": "Ricarica automatica"
+      },
+      "notifica_push": {
+        "name": "Notifica push"
+      },
+      "notifica_google": {
+        "name": "Notifica Google"
+      },
+      "notifica_alexa": {
+        "name": "Notifica Alexa"
+      }
+    },
+    "number": {
+      "soglia_avvio": {
+        "name": "Soglia avvio carica"
+      },
+      "soglia_stop": {
+        "name": "Soglia stop carica"
+      }
+    },
+    "time": {
+      "orario_inizio_notifiche": {
+        "name": "Orario inizio notifiche"
+      },
+      "orario_fine_notifiche": {
+        "name": "Orario fine notifiche"
+      }
+    },
+    "button": {
+      "reset_statistiche": {
+        "name": "Reset statistiche"
+      }
+    }
+  },
+  "services": {
+    "reset_statistiche": {
+      "name": "Reset statistiche",
+      "description": "Azzera i contatori ricariche (oggi, ieri, mese, anno, totali). Senza dispositivo azzera tutti.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Dispositivo",
+          "description": "Dispositivo da azzerare (vuoto = tutti)."
+        }
+      }
+    }
+  }
+}
